@@ -47,6 +47,6 @@
   "devDependencies": {
     "@platform/tools": "1.0.0-develop",
     "react": "16.13.1",
-    "react-native": "0.63.3"
+    "react-native": "0.86.2"
   }
 }
